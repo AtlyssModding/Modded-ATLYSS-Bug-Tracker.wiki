@@ -1,18 +1,18 @@
 # NO LONGER MAINTAINED
-Quick list of mods broken by the November 2025 update (112025.a1 and higher), with a "patched?" check.
+Quick list of mods broken by the November 2025 update (112025.a1 and higher), with patched checkups.
 - 112025.a1: Most of this list
-- 112025.a2: Only broke Emote Wheel (again)
-- 112025.a3: Homebrewery and OrbColors got bugged, HB is patched but will be tracked at [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Homebrewery-Dump#homebrewery)
+- 112025.a2: Emote Wheel (again)
+- 112025.a3: Homebrewery and OrbColors
 - 112025.a4: Nothing
 
 ## Broken
 ### [AtlyssPluginSettings](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssPluginSettings/)
 - V1.0.1: Semi-repeat of EasySettings, resets Settings.json before going dormant
-- Patched? Nope, author is MIA until later notice
+- Author is MIA until later notice
 
 ### [ValhATLYSS](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
 - V0.4.19: Doesn't seem to uncap levels for multiplayer clients
-- Patched? Nope, author is MIA until later notice
+- Author is MIA until later notice
 
 ## Patched
 [**OrbColors**](https://thunderstore.io/c/atlyss/p/Yavamar/OrbColors/)
@@ -40,11 +40,11 @@ Reported by Sonya (V2.0.1) and Emarcee (V2.1.0)
 <img width="295" height="375" alt="V2 0 1" src="https://github.com/user-attachments/assets/33b24c2c-feb7-4004-b768-96cea4bc2fa6" />
 
 [**ServerPrioritizer**](https://thunderstore.io/c/atlyss/p/FleeTime/Flees_ServerPrioritizer/)
-- V0.0.4: Doesn't work
+- V0.0.4: Broke
 - V0.0.5: Switched to another [upload](https://thunderstore.io/c/atlyss/p/AtlyssModding/ServerPrioritizer/). We appreciate your efforts, Flee.
 
 [**AllowAnyNames**](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/)
-- V2.0.1: Doesn't work
+- V2.0.1: Broke
 - V2.0.2: Patched
 
 [**HostModeration**](https://thunderstore.io/c/atlyss/p/Marioalexsan/HostModeration/)\
@@ -57,7 +57,7 @@ Reported by Sonya
 - V.1.2.1: Patched
 
 [**ModAudio**](https://thunderstore.io/c/atlyss/p/Marioalexsan/ModAudio/)
-- V4.1.1: Didn't work, no other harm
+- V4.1.1: Broke
 - V4.1.2: Patched
 
 [**BetterPrismUI**](https://thunderstore.io/c/atlyss/p/Marioalexsan/BetterPrismUI/)
