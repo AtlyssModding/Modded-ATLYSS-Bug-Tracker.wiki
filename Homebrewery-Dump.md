@@ -25,19 +25,6 @@ Tracker (tracking from V4.7.13)
 [**ShadowImp Siloh1 Edit NSFW**](https://thunderstore.io/c/atlyss/p/Siloh1/ShadowImp_Siloh1_Edit_NSFW/)
 - Missing a plugins override folder. The HomebreweryFiles folder must be put in a plugins folder like this: `plugins\HomebreweryFiles`
 
-[**Late Rocker Pack**](https://thunderstore.io/c/atlyss/p/late/Late_Rocker_Pack/)
-- Missing a few SFXs for the assignments, causing half of the weapons and consumables to throw warnings, paths are correct.
-```
-[Warning:Homebrewery] aiwfciy-late-Late_Rocker_Pack-Consumable-aiwfciy usesound name invalid: late-Late_Rocker_Pack-SFX-Songs-aiwfciy
-[Warning:Homebrewery] djpacs-late-Late_Rocker_Pack-Consumable-djpacs usesound name invalid: late-Late_Rocker_Pack-SFX-Songs-djpacs
-[Warning:Homebrewery] ityfyl-late-Late_Rocker_Pack-Consumable-ityfyl usesound name invalid: late-Late_Rocker_Pack-SFX-Songs-ityfyl
-[Warning:Homebrewery] ww-late-Late_Rocker_Pack-Consumable-ww usesound name invalid: late-Late_Rocker_Pack-SFX-Songs-ww
-[Warning:Homebrewery] aiwfciy-w-late-Late_Rocker_Pack-Weapon-aiwfciy _swingSound name invalid: late-Late_Rocker_Pack-SFX-Songs-aiwfciy
-[Warning:Homebrewery] djpacs-w-late-Late_Rocker_Pack-Weapon-djpacs _swingSound name invalid: late-Late_Rocker_Pack-SFX-Songs-djpacs
-[Warning:Homebrewery] ityfyl-w-late-Late_Rocker_Pack-Weapon-ityfyl _swingSound name invalid: late-Late_Rocker_Pack-SFX-Songs-ityfyl
-[Warning:Homebrewery] ww-w-late-Late_Rocker_Pack-Weapon-ww _swingSound name invalid: late-Late_Rocker_Pack-SFX-Songs-ww
-```
-
 [**Scugs and Lizors**](https://thunderstore.io/c/atlyss/p/BlossomLizard/Scugs_and_Lizors/)
 ```
 [Warning:Homebrewery] Bandit Rifle-BlossomLizard-Scugs_and_Lizors-Weapon-RW-Rifle_Bandit _hitSound name invalid: BlossomLizard-Scugs_and_Lizors-SFX-RW-Rifle_Base-HitSound
@@ -82,6 +69,3 @@ Tracker (tracking from V4.7.13)
 [**RuneMellows Thrifts From the Rift**](https://thunderstore.io/c/atlyss/p/RuneMellow/RuneMellows_Thrifts_From_the_Rift/)\
 [**Stoneslabs Outfits**](https://thunderstore.io/c/atlyss/p/Stoneslab/Stoneslabs_Outfits/)
 - Invalid vanilla meshes, nothing to do but wait for Homebrewery to re-add the meshes.
-
-[**Male Yordle Pack**](https://thunderstore.io/c/atlyss/p/JayHog1992/Male_Yordle_Pack/)
-- Lacks boob texturing, author went inactive after so you're not getting this fixed.
