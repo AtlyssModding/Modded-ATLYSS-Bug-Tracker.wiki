@@ -3,9 +3,8 @@ Simple Homebrewery tracker for keeping track of bugs & issues alongside quirks. 
 
 Also acts as a diagnosis for Homebrewery packs, keeping track of what mods have issues and listing the solution, before being forwarded to the authors.\
 [**JSONLint**](https://jsonlint.com/) is the primary method used for troubleshooting Homebrewery packs, suggested for creators to use as well!
-
 # [Homebrewery](https://thunderstore.io/c/atlyss/p/Catman232/Homebrewery/)
-Contacts
+Contacts and resources.
 - [**Discord thread**](https://discord.com/channels/1395549829962137690/1398423309342736414)
 - [**Github User Manual**](https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual)
 - [**Github Scriptables dump**](https://github.com/Catman-232/Homebrewery/tree/main/Scriptable)
@@ -17,7 +16,6 @@ Tracker (tracking from V4.7.13)
 - Major (V4.6.40): Currently suffering a major incompatibility with [Localyssation](https://thunderstore.io/c/atlyss/p/Sallys_Workshop/Localyssation/) that's being looked into, has to be patched on Localyssation's side unfortunately
 - Mid (V4.6.40): Unfortunately there isn't controller compatibility, messing up some aspects like the the extended UI for Dyes or the HB phone
 - Minor (V4.6.32): HB Phone isn't auto-selecting Sanctum, but A-D hotkeys still choose the correct waypoints as if it was
-
 ## Homebrewery packs
 ### Missing Plugins Override Folder
 [**Funtime Foxy Skin for Poons**](https://thunderstore.io/c/atlyss/p/Dr_Mango/Funtime_Foxy_Skin_for_Poons/)\
@@ -31,8 +29,7 @@ Tracker (tracking from V4.7.13)
 ```
 [Error  :Homebrewery] Clea-Items_and_Other_Stuff : GreathelmOfTheWild => JSON parse error: Missing a name for object member.
 ```
-- TBA.
-
+- Last line ends with a comma.
 #
 ### Invalid Assignments
 [**Apparel Pack**](https://thunderstore.io/c/atlyss/p/Fahrenheit/Apparel_pack/)
@@ -40,14 +37,7 @@ Tracker (tracking from V4.7.13)
 [Warning:Homebrewery] Knightly visor-Fahrenheit-Apparel_pack-Helm-KnightVisor _helmOverrideMesh name invalid: halo01
 [Warning:Homebrewery] Knightly visor-Fahrenheit-Apparel_pack-Helm-KnightVisorDown _helmOverrideMesh name invalid: halo01
 ```
-- TBA.
-
-[**True Legendary Hero Bat**](https://thunderstore.io/c/atlyss/p/BigCBlu/True_Legendary_Hero_Bat/)
-```
-[Warning:Homebrewery] True Legendary Hero's Bat-BigCBlu-True_Legendary_Hero_Bat-Weapon-Legendary_Hero_Bat _hitSound name invalid: BigCBlu-True_Legendary_Hero_Bat-SFX-Legendary_Hero_Bat-ElectricHit
-[Warning:Homebrewery] True Legendary Hero's Bat 2H-BigCBlu-True_Legendary_Hero_Bat-Weapon-Legendary_Hero_Bat2H _hitSound name invalid: BigCBlu-True_Legendary_Hero_Bat-SFX-Legendary_Hero_Bat-ElectricHit
-```
-- TBA.
+- I think you can simply remove the field, it's already using an ArmorRender.
 
 [**ConsuMadness**](https://thunderstore.io/c/atlyss/p/Pr0t0genos_El_T0stas/ConsuMadness/)
 ```
@@ -55,6 +45,7 @@ Tracker (tracking from V4.7.13)
 [Warning:Homebrewery] 8-5-Pr0t0genos_El_T0stas-ConsuMadness-Consumable-Belle_Eight-Five usesound name invalid: Pr0t0genos_El_T0stas-ConsuMadness-SFX-singles-Belle_D_1
 [Warning:Homebrewery] SPITFIRE-Pr0t0genos_El_T0stas-ConsuMadness-Consumable-Belle_Spitfire usesound name invalid: Pr0t0genos_El_T0stas-ConsuMadness-SFX-singles-spitfire
 ```
+- The SFX files are missing.
 
 [**Scugs and Lizors**](https://thunderstore.io/c/atlyss/p/BlossomLizard/Scugs_and_Lizors/)
 ```
@@ -63,9 +54,13 @@ Tracker (tracking from V4.7.13)
 [Warning:Homebrewery] Mystic Rifle-BlossomLizard-Scugs_and_Lizors-Weapon-RW-Rifle_Mystic _hitSound name invalid: BlossomLizard-Scugs_and_Lizors-SFX-RW-Rifle_Base-HitSound
 [Warning:Homebrewery] Novice Rifle-BlossomLizard-Scugs_and_Lizors-Weapon-RW-Rifle_Novice _hitSound name invalid: BlossomLizard-Scugs_and_Lizors-SFX-RW-Rifle_Base-HitSound
 ```
-- The HitSound SFX is a text file, idk why the author didn't just not fill the `_hitSound` field if they knew its not working and instead just made up 4 error logs.
+- The HitSound SFX is a text file, idk why the author didn't just not fill the `_hitSound` field if they knew its not working and instead made up 4 error logs.
 
-
+[**Kita Bits**](https://thunderstore.io/c/atlyss/p/Kita/Kits_Bits/)
+```
+[Warning:Homebrewery] Burning Conviction-Kita-Kits_Bits-Weapon-KB_koiclaws _enchantCostItem found multiple matches: rock. Consider making it more specific. Using the first match.
+```
+- It's cap-sensitive, "Rock".
 #
 ### Unnecesesary GLB Data
 [**AbyssalRam Abyssal Imp Skin**](https://thunderstore.io/c/atlyss/p/AbyssalRam/AbyssalRam_Abyssal_Imp_Skin/)\
