@@ -33,6 +33,13 @@ Mirror.ThreadLog:Initialize()
 [Warning:  ModAudio] This likely means that boss music replacements will fail to be applied correctly.
 [Warning:  ModAudio] Please notify the mod creator about this!
 ```
+### [**MapLoader**](https://thunderstore.io/c/atlyss/p/FireNoobsta/MapLoader/)
+- Seems to have died from the network changes, doesn't load maps at all.
+```
+[Error  : Unity Log] MissingMethodException: Method not found: void Mirror.NetworkServer.Spawn(UnityEngine.GameObject,Mirror.NetworkConnection)
+Stack trace:
+(wrapper dynamic-method) MapInstance.DMD<MapInstance::Start>(MapInstance)
+```
 ### [**Atlyss_Emote_Wheel**](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
 - Cluster of errors when its UI is brought up, author hasn't been made aware yet.
 ```
@@ -46,7 +53,7 @@ TMPro.TextMeshProUGUI.Rebuild (UnityEngine.UI.CanvasUpdate update) (at <04ec72f2
 UnityEngine.UI.CanvasUpdateRegistry.PerformUpdate () (at <fe101723db514da7b086b072e793e855>:0)
 UnityEngine.Canvas:SendWillRenderCanvases()
 ```
-### [**ChatX**](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)
+### [**ChatX**](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/) - ([Github](https://github.com/BobFromIHT/ChatX))
 - Seems to quietly die? Author was made aware.
 ```
 [Warning:  HarmonyX] AccessTools.DeclaredMethod: Could not find method for type InGameUI and name RefreshParams_LocatePlayer and parameters 
@@ -67,14 +74,14 @@ BepInEx.Bootstrap.Chainloader:Start()
 UnityEngine.Application:.cctor()
 Mirror.ThreadLog:Initialize()
 ```
-### [**Clearwater_ToolbarTweaks**](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_ToolbarTweaks/) | ([Github](https://github.com/ClearwaterUK/atlyss-uitweaks))
+### [**Clearwater_ToolbarTweaks**](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_ToolbarTweaks/) - ([Github](https://github.com/ClearwaterUK/atlyss-uitweaks))
 - Error spam, mod might need to be deprecated due to author inactivity.
 ```
 [Error  : Unity Log] MissingFieldException: Field not found: bool .ScriptableCreep._isElite Due to: Could not find field in class
 Stack trace:
 (wrapper dynamic-method) StatusEntityGUI.DMD<StatusEntityGUI::Update>(StatusEntityGUI)
 ```
-### [**AllowAnyNames**](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/) | ([Github](https://github.com/Marioalexsan/AtlyssMods/tree/main/AllowAnyNames))
+### [**AllowAnyNames**](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/) - ([Github](https://github.com/Marioalexsan/AtlyssMods/tree/main/AllowAnyNames))
 - Error spam from conflict with the new vanilla rename button, author was made aware.
 ```
 [Error  : Unity Log] MissingFieldException: Field not found: bool .CharacterSelectManager._deleteCharacterPrompt Due to: Could not find field in class
@@ -83,7 +90,7 @@ Stack trace:
 CharacterSelectManager.Handle_CharacterSelectControl () (at <80981963b5174cdcacde983b4ab5506e>:0)
 CharacterSelectManager.Update () (at <80981963b5174cdcacde983b4ab5506e>:0)
 ```
-### [**Atlyss_DPSUI**](https://thunderstore.io/c/atlyss/p/Soggy_Pancake/Atlyss_DPSUI/) | ([Github](https://github.com/Soggy-Pancake/Atlyss-DPSUI))
+### [**Atlyss_DPSUI**](https://thunderstore.io/c/atlyss/p/Soggy_Pancake/Atlyss_DPSUI/) - ([Github](https://github.com/Soggy-Pancake/Atlyss-DPSUI))
 - Patch was prepared in advance.
 ```
 [Warning:  HarmonyX] AccessTools.DeclaredMethod: Could not find method for type StatusEntityGUI and name UserCode_Target_Display_FloatingNumber__StatusEntity__FloatTextColor__Int32__Int32__Int32 and parameters 
@@ -101,7 +108,7 @@ BepInEx.Bootstrap.Chainloader:Start()
 UnityEngine.Application:.cctor()
 Mirror.ThreadLog:Initialize()
 ```
-### [**NPCAppearanceMod**](https://thunderstore.io/c/atlyss/p/rydoq/NPCAppearanceMod/) | ([**Github**](https://github.com/rydoq/angelaboobs))
+### [**NPCAppearanceMod**](https://thunderstore.io/c/atlyss/p/rydoq/NPCAppearanceMod/) - ([**Github**](https://github.com/rydoq/angelaboobs))
 - Unknown, author was made aware.
 ```
 [Error  : Unity Log] UnityException: Internal_CreateGameObject is not allowed to be called from a MonoBehaviour constructor (or instance field initializer), call it in Awake or Start instead. Called from MonoBehaviour 'NPCPatcherBase' on game object 'BepInEx_Manager'.
@@ -116,9 +123,9 @@ BepInEx.Bootstrap.Chainloader:Start()
 UnityEngine.Application:.cctor()
 Mirror.ThreadLog:Initialize()
 ```
-### [**PerfectGuard**](https://thunderstore.io/c/atlyss/p/Marioalexsan/PerfectGuard/) | ([**Github**](https://github.com/Marioalexsan/AtlyssPerfectGuard))
+### [**PerfectGuard**](https://thunderstore.io/c/atlyss/p/Marioalexsan/PerfectGuard/) - ([**Github**](https://github.com/Marioalexsan/AtlyssPerfectGuard))
 - Mirror changes have made the mod furiously throw out network spam detection warnings, author was made aware.
-### [**BetterPrismUI**](https://thunderstore.io/c/atlyss/p/Marioalexsan/BetterPrismUI/) | ([**Github**](https://github.com/Marioalexsan/AtlyssMods/tree/main/BetterPrismUI))
+### [**BetterPrismUI**](https://thunderstore.io/c/atlyss/p/Marioalexsan/BetterPrismUI/) - ([**Github**](https://github.com/Marioalexsan/AtlyssMods/tree/main/BetterPrismUI))
 - Unknown, author was made aware.
 ```
 [Warning:BetterPrismUI] Couldn't find branch location to transpile for DisplayWorldHealbarDuringPrism!
@@ -150,7 +157,7 @@ Stack trace:
 Mirror.NetworkManager.StopClient () (at <d51247548c3d43f8afa122b20bfc57ab>:0)
 Mirror.NetworkManager.OnApplicationQuit () (at <d51247548c3d43f8afa122b20bfc57ab>:0)
 ```
-### [**AtlyssGLTF**](https://thunderstore.io/c/atlyss/p/Marioalexsan/AtlyssGLTF/) | ([Github](https://github.com/Marioalexsan/AtlyssGLTF))
+### [**AtlyssGLTF**](https://thunderstore.io/c/atlyss/p/Marioalexsan/AtlyssGLTF/) - ([Github](https://github.com/Marioalexsan/AtlyssGLTF))
 - Unknown, author was made aware.
 ```
 [Warning:  HarmonyX] AccessTools.DeclaredMethod: Could not find method for type Unity.Burst.BurstCompiler and name Compile and parameters (object, bool)
