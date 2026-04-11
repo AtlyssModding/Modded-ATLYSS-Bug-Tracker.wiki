@@ -1,28 +1,6 @@
 # UNRELEASED CONTENT AHEAD
 This is a list of mods broken in the QA-Test build provided to modders by Kiseff, which has updated to the latest Unity version (6000.3.5f2 LTS) and new Mirror netcode. It is subject to change with varying levels of severity but is a precaution measure to pinpoint issues in advance. For mod creators, contact Kiseff by Email at `kiseffc@gmail.com` to request access.
 #
-### [**Homebrewery**](https://thunderstore.io/c/atlyss/p/Catman232/Homebrewery/)
-- More things being renamed, patches were already prepared. Note for authors: the JSON properties for elemental resistance have been renamed, you will need to fix them yourself if you want the stats to work.
-```
-[Warning:  HarmonyX] AccessTools.DeclaredMethod: Could not find method for type CombatCollider and name Server_ApplyDamage and parameters 
-[Error  : Unity Log] ArgumentException: Undefined target method for patch method static void Homebrewery.Code.ForceMiss::Server_ApplyDamagePatch(CombatCollider __instance, Int32& _damageValue)
-Stack trace:
-HarmonyLib.PatchClassProcessor.PatchWithAttributes (System.Reflection.MethodBase& lastOriginal) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-HarmonyLib.PatchClassProcessor.Patch () (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-Rethrow as HarmonyException: Patching exception in method null
-HarmonyLib.PatchClassProcessor.ReportException (System.Exception exception, System.Reflection.MethodBase original) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-HarmonyLib.PatchClassProcessor.Patch () (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-HarmonyLib.Harmony.<PatchAll>b__11_0 (System.Type type) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-HarmonyLib.CollectionExtensions.Do[T] (System.Collections.Generic.IEnumerable`1[T] sequence, System.Action`1[T] action) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-HarmonyLib.Harmony.PatchAll (System.Reflection.Assembly assembly) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-Homebrewery.HB.Awake () (at ./HB.cs:602)
-UnityEngine.GameObject:AddComponent(Type)
-BepInEx.Bootstrap.Chainloader:Start()
-UnityEngine.Application:.cctor()
-Mirror.ThreadLog:Initialize()
-
-[Error  :Homebrewery] HB.Awake() did not complete, skipping Cache_HBScriptableAssets()!
-```
 ### [**ModAudio**](https://thunderstore.io/c/atlyss/p/Marioalexsan/ModAudio/) - ([Github](https://github.com/Marioalexsan/AtlyssModAudio))
 - Patch failures for certain audio might break some things.
 ```
