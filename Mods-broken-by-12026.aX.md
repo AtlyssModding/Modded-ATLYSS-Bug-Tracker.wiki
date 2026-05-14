@@ -1,4 +1,4 @@
-Quick list of mods broken by the 2026 January update (112026.a1 and higher) with patched checkups.\
+Quick list of mods broken by the January 2026 update (112026.a1 and higher) with patched checkups.\
 Thanks to Newt for giving me a head start on the list. <3
 - 12026.a1: Ditto.
 - 12026.a2: Nothing.
