@@ -2,6 +2,6 @@
   - [**SFW**](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/ATLYSS-Bug-Tracker#sfw)
   - [**NSFW**](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/ATLYSS-Bug-Tracker#nsfw)
   - [**Deprecated**](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/ATLYSS-Bug-Tracker#deprecated)
-- [**Homebrewery Dump**](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Homebrewery-Dump)
+- [**Homebrewery Dump**](https://github.com/AtlyssModding/Modded-ATLYSS-Bug-Tracker/wiki/Homebrewery-Dump)
 - [**Mods broken in the QA-Test**](https://github.com/AtlyssModding/Modded-ATLYSS-Bug-Tracker/wiki/Mods-broken-in-the-QA%E2%80%90Test)
-- [**Mods broken by 12026.aX**](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-12026.aX)
+- [**Mods broken by 12026.aX**](https://github.com/AtlyssModding/Modded-ATLYSS-Bug-Tracker/wiki/Mods-broken-by-12026.aX)
