@@ -16,16 +16,6 @@ Tracker (tracking from V4.7.30)
 - Mid (V4.6.40): Unfortunately there isn't controller compatibility, messing up some aspects like the the extended UI for Dyes or the HB phone.
 - Minor (V4.6.32): HB Phone isn't auto-selecting Sanctum, but A-D hotkeys still choose the correct waypoints as if it was.
 # Homebrewery Packs
-## Missing Plugins Override Folder
-<details><summary><b>List of Packages</b></summary>
-
-- Missing a plugins override folder. The HomebreweryFiles folder must be put in a plugins folder like this: `plugins\HomebreweryFiles`\
-[**Funtime Foxy Skin for Poons**](https://thunderstore.io/c/atlyss/p/Dr_Mango/Funtime_Foxy_Skin_for_Poons/)\
-[**OrcaFinCape**](https://thunderstore.io/c/atlyss/p/themossgarden/OrcaFinCape/)\
-[**Overalls**](https://thunderstore.io/c/atlyss/p/Cozzy/Overalls/)\
-[**ShadowImp Siloh1 Edit NSFW**](https://thunderstore.io/c/atlyss/p/Siloh1/ShadowImp_Siloh1_Edit_NSFW/)
-</details>
-
 ## Invalid JSON
 - [**Items and Other Stuff**](https://thunderstore.io/c/atlyss/p/Clea/Items_and_Other_Stuff/)\
 Last line ends with a comma.
