@@ -25,12 +25,6 @@ Last line ends with a comma.
 ## Invalid Assignments
 <details><summary><b>List of Packages</b></summary>
 
-- [**Apparel Pack**](https://thunderstore.io/c/atlyss/p/Fahrenheit/Apparel_pack/)\
-You can remove the field, it's already using an ArmorRender.
-```
-[Warning:Homebrewery] Knightly visor-Fahrenheit-Apparel_pack-Helm-KnightVisor _helmOverrideMesh name invalid: halo01
-[Warning:Homebrewery] Knightly visor-Fahrenheit-Apparel_pack-Helm-KnightVisorDown _helmOverrideMesh name invalid: halo01
-```
 - [**Kita Bits**](https://thunderstore.io/c/atlyss/p/Kita/Kits_Bits/)\
 It's cap-sensitive, "Rock".
 ```
