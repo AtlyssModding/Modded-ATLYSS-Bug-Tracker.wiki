@@ -38,12 +38,6 @@ The HitSound SFX is a text file.
 [Warning:Homebrewery] Mystic Rifle-BlossomLizard-Scugs_and_Lizors-Weapon-RW-Rifle_Mystic _hitSound name invalid: BlossomLizard-Scugs_and_Lizors-SFX-RW-Rifle_Base-HitSound
 [Warning:Homebrewery] Novice Rifle-BlossomLizard-Scugs_and_Lizors-Weapon-RW-Rifle_Novice _hitSound name invalid: BlossomLizard-Scugs_and_Lizors-SFX-RW-Rifle_Base-HitSound
 ```
-- [**The Blossoms Armoury**](https://thunderstore.io/c/atlyss/p/The_Blossoms/The_Blossoms_Armoury/)\
-Both files are missing.
-```
-[Warning:Homebrewery] Mad Hound’s Blade (Weapon)-The_Blossoms-The_Blossoms_Armoury-Weapon-Jawlock_Hidden weaponMesh not found: The_Blossoms-The_Blossoms_Armoury-Mesh-Remnant_Tiny_Cube
-[Warning:Homebrewery] Dark Sword-The_Blossoms-The_Blossoms_Armoury-Weapon-Shadow_Sword _drawSound name invalid: The_Blossoms-The_Blossoms_Armoury-SFX-WeaponSounds-WeaponSound30
-```
 - [**True Legendary Hero Bat**](https://thunderstore.io/c/atlyss/p/BigCBlu/True_Legendary_Hero_Bat/)\
 The file is missing and instead in the ModAudio implementation folder.
 ```
