@@ -19,17 +19,17 @@ Patch failures for certain features might break things. Author is aware.
 </details>
 
 #
-- [**MapLoader**](https://thunderstore.io/c/atlyss/p/FireNoobsta/MapLoader/)\
-Broken from network changes, doesn't load maps at all. Author is aware.
+- [**MapLoader**](https://thunderstore.io/c/atlyss/p/FireNoobsta/MapLoader/)
+- [**Prop_Placer**](https://thunderstore.io/c/atlyss/p/FireNoobsta/Prop_Placer/)\
+Broken from network changes, doesn't load maps/props at all. Patches were prepared in advance
+
+<details>
+
 ```
 [Error  : Unity Log] MissingMethodException: Method not found: void Mirror.NetworkServer.Spawn(UnityEngine.GameObject,Mirror.NetworkConnection)
 Stack trace:
 (wrapper dynamic-method) MapInstance.DMD<MapInstance::Start>(MapInstance)
 ```
-#
-- [**Prop_Placer**]()\
-Broken from network changes, doesn't load props at all. Author is aware.
-<details>
 
 ```
 [Error  : Unity Log] MissingMethodException: Method not found: void Mirror.NetworkServer.Spawn(UnityEngine.GameObject,Mirror.NetworkConnection)
@@ -121,7 +121,7 @@ CharacterSelectManager.Update () (at <80981963b5174cdcacde983b4ab5506e>:0)
 
 #
 - [**Atlyss_DPSUI**](https://thunderstore.io/c/atlyss/p/Soggy_Pancake/Atlyss_DPSUI/) - ([**Github**](https://github.com/Soggy-Pancake/Atlyss-DPSUI))\
-Patch was prepared in advance.
+Broken. Patch was prepared in advance.
 <details>
 
 ```
@@ -174,7 +174,7 @@ Unknown. Author is aware.
 ```
 #
 - [**ServerAnnouncements**](https://thunderstore.io/c/atlyss/p/Eleen/ServerAnnouncements/)\
-Network changes made this start throwing out eerrors when entering and exiting servers.
+Network changes made this start throwing out errors when entering and exiting servers.
 <details>
 
 ```
