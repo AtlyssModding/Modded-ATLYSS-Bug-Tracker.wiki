@@ -1,8 +1,11 @@
 # UNRELEASED CONTENT AHEAD
 This is a list of mods broken in the QA-Test build provided to modders by Kiseff, which has updated to the latest Unity version (6000.3.5f2 LTS) and new Mirror netcode. It is subject to change with varying levels of severity but is a precaution measure to pinpoint issues in advance. For mod creators, contact Kiseff by Email at `kiseffc@gmail.com` to request access.
 #
-- [**ModAudio**](https://thunderstore.io/c/atlyss/p/Marioalexsan/ModAudio/) - ([**Github**s](https://github.com/Marioalexsan/AtlyssModAudio))\
-Patch failures for certain audio might break some things.
+- [**Homebrewery**](https://thunderstore.io/c/atlyss/p/Catman232/Homebrewery/)\
+You'll need to switch to [**HomebreweryTEST**](https://thunderstore.io/c/atlyss/p/Catman232/HomebreweryTEST/) to play on the QA Branch!
+#
+- [**ModAudio**](https://thunderstore.io/c/atlyss/p/Marioalexsan/ModAudio/) - ([**Github**](https://github.com/Marioalexsan/AtlyssModAudio))\
+Patch failures for certain features might break things. Author is aware.
 <details>
 
 ```
@@ -17,15 +20,39 @@ Patch failures for certain audio might break some things.
 
 #
 - [**MapLoader**](https://thunderstore.io/c/atlyss/p/FireNoobsta/MapLoader/)\
-Seems to have died from the network changes, doesn't load maps at all.
+Broken from network changes, doesn't load maps at all. Author is aware.
 ```
 [Error  : Unity Log] MissingMethodException: Method not found: void Mirror.NetworkServer.Spawn(UnityEngine.GameObject,Mirror.NetworkConnection)
 Stack trace:
 (wrapper dynamic-method) MapInstance.DMD<MapInstance::Start>(MapInstance)
 ```
 #
-- [**Atlyss_Emote_Wheel**](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)\
-Cluster of errors when its UI is brought up, author hasn't been made aware yet.
+- [**Prop_Placer**]()\
+Broken from network changes, doesn't load props at all. Author is aware.
+<details>
+
+```
+[Error  : Unity Log] MissingMethodException: Method not found: void Mirror.NetworkServer.Spawn(UnityEngine.GameObject,Mirror.NetworkConnection)
+Stack trace:
+PlayerPropManager.TryPlaceAction (System.String prefabName) (at <0ddc1e54c71943d3aa97efbc017a137a>:0)
+CommandHandler+ChatBehaviour_Rpc_RecieveChatMessage.Prefix (ChatBehaviour& __instance, System.String& message) (at <0ddc1e54c71943d3aa97efbc017a137a>:0)
+(wrapper dynamic-method) ChatBehaviour.DMD<ChatBehaviour::Rpc_RecieveChatMessage>(ChatBehaviour,string,bool,ChatBehaviour/ChatChannel)
+ChatBehaviour.UserCode_Cmd_SendChatMessage__String__ChatChannel (System.String _message, ChatBehaviour+ChatChannel _chatChannel) (at <d769bcda4449473dbfd0ef630c381ba1>:0)
+(wrapper dynamic-method) ChatBehaviour.DMD<ChatBehaviour::Cmd_SendChatMessage>(ChatBehaviour,string,ChatBehaviour/ChatChannel)
+(wrapper dynamic-method) ChatBehaviour.DMD<ChatBehaviour::Send_ChatMessage>(ChatBehaviour,string)
+UnityEngine.Events.InvokableCall`1[T1].Invoke (T1 args0) (at <4a34e92ea25e4043a947f7ae39562b49>:0)
+UnityEngine.Events.UnityEvent`1[T0].Invoke (T0 arg0) (at <4a34e92ea25e4043a947f7ae39562b49>:0)
+UnityEngine.UI.InputField.SendOnSubmit () (at <f5009a43d08d431284b972d0f90306e0>:0)
+UnityEngine.UI.InputField.OnUpdateSelected (UnityEngine.EventSystems.BaseEventData eventData) (at <f5009a43d08d431284b972d0f90306e0>:0)
+UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.IUpdateSelectedHandler handler, UnityEngine.EventSystems.BaseEventData eventData) (at <f5009a43d08d431284b972d0f90306e0>:0)
+UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) (at <f5009a43d08d431284b972d0f90306e0>:0)
+UnityEngine.EventSystems.EventSystem:Update()
+```
+</details>
+
+#
+- [**Atlyss_Emote_Wheel**](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/) - ([**Github**](https://github.com/Snivyxxy/AtlyssEmoteWheel/))\
+Cluster of errors when the UI is brought up. Maintainer is aware.
 <details>
 
 ```
@@ -42,8 +69,9 @@ UnityEngine.Canvas:SendWillRenderCanvases()
 </details>
 
 #
-- [**ChatX**](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/) - ([**Github**](https://github.com/BobFromIHT/ChatX))\
-Seems to quietly die? Author was made aware.
+- [**ChatX**](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/) - ([**Github**](https://github.com/BobFromIHT/ChatX))
+- [**ServX**](https://thunderstore.io/c/atlyss/p/BobFromIT/ServX/)(?)\
+Broken. Author is aware.
 <details>
 
 ```
@@ -68,16 +96,18 @@ Mirror.ThreadLog:Initialize()
 </details>
 
 #
-- [**Clearwater_ToolbarTweaks**](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_ToolbarTweaks/) - ([**Github**](https://github.com/ClearwaterUK/atlyss-uitweaks))\
-Error spam, mod might need to be deprecated due to author inactivity.
+- [**Clearwater_ToolbarTweaks**](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_ToolbarTweaks/) - ([**Github**](https://github.com/ClearwaterUK/atlyss-uitweaks))
+- [**AtlyssExecuteHPIndicator**](https://thunderstore.io/c/atlyss/p/BLKNeko/AtlyssExecuteHPIndicator/)\
+Error spam from the Elite property being changed from bool to enum. Toolbar Tweaks may be reuploaded due to author inactivity and author is aware respectively.
 ```
 [Error  : Unity Log] MissingFieldException: Field not found: bool .ScriptableCreep._isElite Due to: Could not find field in class
 Stack trace:
 (wrapper dynamic-method) StatusEntityGUI.DMD<StatusEntityGUI::Update>(StatusEntityGUI)
+AtlyssExecuteHPIndicatorMod.AtlyssExecuteHPIndicatorPlugin.FixedUpdate () (at <7c75e8558001473c882405fcfe4ea7f8>:0)
 ```
 #
 - [**AllowAnyNames**](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/) - ([**Github**](https://github.com/Marioalexsan/AtlyssMods/tree/main/AllowAnyNames))\
-Error spam from conflict with the new vanilla rename button, author was made aware.
+Error spam from conflict with the new vanilla rename button. Author is aware.
 <details>
 
 ```
@@ -114,7 +144,7 @@ Mirror.ThreadLog:Initialize()
 
 #
 - [**NPCAppearanceMod**](https://thunderstore.io/c/atlyss/p/rydoq/NPCAppearanceMod/) - ([**Github**](https://github.com/rydoq/angelaboobs))\
-Unknown, author was made aware.
+Broken. Author is aware.
 <details>
 
 ```
@@ -134,25 +164,17 @@ Mirror.ThreadLog:Initialize()
 
 #
 - [**PerfectGuard**](https://thunderstore.io/c/atlyss/p/Marioalexsan/PerfectGuard/) - ([**Github**](https://github.com/Marioalexsan/AtlyssPerfectGuard))\
-Mirror changes have made the mod furiously throw out network spam detection warnings, author was made aware.
+Network changes made the mod furiously throw out networ spam detection warnings. Author is aware.
 #
 - [**BetterPrismUI**](https://thunderstore.io/c/atlyss/p/Marioalexsan/BetterPrismUI/) - ([**Github**](https://github.com/Marioalexsan/AtlyssMods/tree/main/BetterPrismUI))\
-Unknown, author was made aware.
+Unknown. Author is aware.
 ```
 [Warning:BetterPrismUI] Couldn't find branch location to transpile for DisplayWorldHealbarDuringPrism!
 [Warning:BetterPrismUI] World healthbar display may be impacted! Please notify the mod developer about this!
 ```
 #
-- [**AtlyssExecuteHPIndicator**](https://thunderstore.io/c/atlyss/p/BLKNeko/AtlyssExecuteHPIndicator/)\
-Error spam, author was made aware.
-```
-[Error  : Unity Log] MissingFieldException: Field not found: bool .ScriptableCreep._isElite Due to: Could not find field in class
-Stack trace:
-AtlyssExecuteHPIndicatorMod.AtlyssExecuteHPIndicatorPlugin.FixedUpdate () (at <7c75e8558001473c882405fcfe4ea7f8>:0)
-```
-#
 - [**ServerAnnouncements**](https://thunderstore.io/c/atlyss/p/Eleen/ServerAnnouncements/)\
-Mirror changes made this start throwing out errors when entering or exiting servers (which singleplayer counts as).
+Network changes made this start throwing out eerrors when entering and exiting servers.
 <details>
 
 ```
@@ -176,7 +198,7 @@ Mirror.NetworkManager.OnApplicationQuit () (at <d51247548c3d43f8afa122b20bfc57ab
 
 # 
 - [**AtlyssGLTF**](https://thunderstore.io/c/atlyss/p/Marioalexsan/AtlyssGLTF/) - ([**Github**](https://github.com/Marioalexsan/AtlyssGLTF))\
-Unknown, author was made aware.
+Not broken but throws out errors. Author is aware.
 <details>
 
 ```
