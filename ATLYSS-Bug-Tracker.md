@@ -139,20 +139,6 @@ SettingsManager:Awake()
 </details>
 
 #
-- [**AtlyssPluginSettings**](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssPluginSettings/) - ([**Github page**](https://github.com/portalsam1/AtlyssPluginSettings))\
-Incompatible with EasySettings, appearing on top of it in the settings. And currently broken due to updates.
-<details>
-
-```
-[Error  :PluginSettings] GameObject "_SettingsManager/Canvas_SettingsMenu/_dolly_settingsMenu/_dolly_videoSettingsTab/_backdrop_videoSettings/Scroll View/Viewport/Content/_header_GameEffectSettings" could not be found! Please report this as an issue. [ https://github.com/portalsam1/AtlyssPluginSettings ]
-[Error  :PluginSettings] GameObject "_SettingsManager/Canvas_SettingsMenu/_dolly_settingsMenu/_dolly_videoSettingsTab/_backdrop_videoSettings/Scroll View/Viewport/Content/_cell_jiggleBonesToggle" could not be found! Please report this as an issue. [ https://github.com/portalsam1/AtlyssPluginSettings ]
-[Error  :PluginSettings] GameObject "_SettingsManager/Canvas_SettingsMenu/_dolly_settingsMenu/_dolly_inputSettingsTab/_backdrop/Scroll View/Viewport/Content/_cell_keybinding_up" could not be found! Please report this as an issue. [ https://github.com/portalsam1/AtlyssPluginSettings ]
-[Error  :PluginSettings] GameObject "_SettingsManager/Canvas_SettingsMenu/_dolly_settingsMenu/_dolly_inputSettingsTab/_backdrop/Scroll View/Viewport/Content/_cell_cameraSensitivity/Button_01" could not be found! Please report this as an issue. [ https://github.com/portalsam1/AtlyssPluginSettings ]
-[Error  :PluginSettings] One or more UI elements were not found. Mod will not take any affect.
-```
-</details>
-
-#
 - [**ValhATLYSS**](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)\
 Mostly functional but level uncapping does not work for multiplayer clients. 
 #
@@ -187,7 +173,7 @@ Stack trace:
 ATLYSS_UiTweaks.Harmony_Patches.DisplayXPToNextLevelPatch.patchExpBar (InGameUI& __instance, PlayerStats ____pStats, UnityEngine.UI.Text& ____text_experienceCounter) (at <8e8d78b0120e4ee1817e3e79ac33cb3c>:0)
 ```
 #
-- [**Penggrin QOL**](https://thunderstore.io/c/atlyss/p/penggrin12/Penggrin_QOL/) - ([**Github contact**](https://github.com/penggrin12))\
+- [**Penggrin_QOL**](https://thunderstore.io/c/atlyss/p/penggrin12/Penggrin_QOL/) - ([**Github contact**](https://github.com/penggrin12))\
 Affects all interaction radiuses instead of item pickup radiuses (NPCs, Switches, Fishing and Mining nodes, the latter two throwing a reach error if too far away).
 #
 - [**AtlyssCharacterFreedom**](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssCharacterFreedom/) - ([**Github page**](https://github.com/portalsam1/AtlyssCharacterFreedom))\
@@ -199,7 +185,7 @@ Messes up the hue sprites for Skin & Hair and uncaps the camera zoom-in.\
 <details><summary><b>Tracker List</b></summary>
 
 - [**VORE**](https://thunderstore.io/c/atlyss/p/Koogle/VORE/) - ([**Discord server**](https://discord.gg/pa6tETMgw8))\
-Overwrites BeyondLimits due to sharing IDs including the same bugs previously stated, patcher won't handle these.\
+Overwrites BeyondLimits due to sharing IDs including the same bugs previously stated, patcher won't handle these.
 
 If someone is digested by another player then taken to a map invalid to them (like a custom map), the game will softlock them with an infinite loading screen. (This is a Unity bug that affects vanilla)\
 LCtrl + F12 should work for exiting the softlock.
@@ -215,7 +201,7 @@ Throws out a harmless error when you boot up the game. Ignore it.
 <details><summary><b>Tracker List</b></summary>
 
 - [**AppearancePlus**](https://thunderstore.io/c/atlyss/p/Nuilescent/AppearancePlus/)\
-Breaks the ability to send messages and has a faulty file structure for mod managers. (Broken for versions past July 2025)
+Breaks the ability to send messages and has a faulty file structure for mod managers. [**Replacement**](https://thunderstore.io/c/atlyss/p/SnivyXXY/MoreBankTabsFixed/)
 <details>
 
 ```
@@ -233,8 +219,125 @@ UnityEngine.EventSystems.EventSystem:Update()
 </details>
 
 #
-- [**Clearwater AdditionalFastTravel**](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_AdditionalFastTravel/) - ([**Github page**](https://github.com/ClearwaterUK/atlyss-additionalfasttravel))\
-`/warp` softlocks and `/goto` doesn't work anymore. (Broken for versions past October 2025)
+- [**BepInEx_Fixer**](https://thunderstore.io/c/atlyss/p/StuntedRaccoon/BepInEx_Fixer/) - ([**Github page**](https://github.com/Skizerzz/BepInExFixer))\
+Throws out a harmless error, ignore it.
+<details>
+
+```
+[Warning:  HarmonyX] AccessTools.DeclaredMethod: Could not find method for type GameManager and name Init_CacheExplorer and parameters 
+[Error  : Unity Log] ArgumentException: Undefined target method for patch method static bool BepInExFixer.Plugin+GameManager_Init_CacheExplorer::Prefix()
+Stack trace:
+HarmonyLib.PatchClassProcessor.PatchWithAttributes (System.Reflection.MethodBase& lastOriginal) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
+HarmonyLib.PatchClassProcessor.Patch () (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
+Rethrow as HarmonyException: Patching exception in method null
+HarmonyLib.PatchClassProcessor.ReportException (System.Exception exception, System.Reflection.MethodBase original) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
+HarmonyLib.PatchClassProcessor.Patch () (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
+HarmonyLib.Harmony.<PatchAll>b__11_0 (System.Type type) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
+HarmonyLib.CollectionExtensions.Do[T] (System.Collections.Generic.IEnumerable`1[T] sequence, System.Action`1[T] action) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
+HarmonyLib.Harmony.PatchAll (System.Reflection.Assembly assembly) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
+HarmonyLib.Harmony.PatchAll () (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
+BepInExFixer.Plugin.Awake () (at <6fab36cfbef64bf1b0ce8cd54432c538>:0)
+UnityEngine.GameObject:AddComponent(Type)
+BepInEx.Bootstrap.Chainloader:Start()
+UnityEngine.Application:.cctor()
+SettingsManager:Awake()
+```
+</details>
+
+#
+- [**AtlyssPluginSettings**](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssPluginSettings/) - ([**Github page**](https://github.com/portalsam1/AtlyssPluginSettings))\
+Incompatible with EasySettings, appearing on top of it in the settings. Currently broken due to updates.
+<details>
+
+```
+[Error  :PluginSettings] GameObject "_SettingsManager/Canvas_SettingsMenu/_dolly_settingsMenu/_dolly_videoSettingsTab/_backdrop_videoSettings/Scroll View/Viewport/Content/_header_GameEffectSettings" could not be found! Please report this as an issue. [ https://github.com/portalsam1/AtlyssPluginSettings ]
+[Error  :PluginSettings] GameObject "_SettingsManager/Canvas_SettingsMenu/_dolly_settingsMenu/_dolly_videoSettingsTab/_backdrop_videoSettings/Scroll View/Viewport/Content/_cell_jiggleBonesToggle" could not be found! Please report this as an issue. [ https://github.com/portalsam1/AtlyssPluginSettings ]
+[Error  :PluginSettings] GameObject "_SettingsManager/Canvas_SettingsMenu/_dolly_settingsMenu/_dolly_inputSettingsTab/_backdrop/Scroll View/Viewport/Content/_cell_keybinding_up" could not be found! Please report this as an issue. [ https://github.com/portalsam1/AtlyssPluginSettings ]
+[Error  :PluginSettings] GameObject "_SettingsManager/Canvas_SettingsMenu/_dolly_settingsMenu/_dolly_inputSettingsTab/_backdrop/Scroll View/Viewport/Content/_cell_cameraSensitivity/Button_01" could not be found! Please report this as an issue. [ https://github.com/portalsam1/AtlyssPluginSettings ]
+[Error  :PluginSettings] One or more UI elements were not found. Mod will not take any affect.
+```
+</details>
+
+#
+- [**SpikeQuestItems**](https://thunderstore.io/c/atlyss/p/ScottyFoxArt/SpikeQuestItems/) - ([**Github page**](https://github.com/ScottyFox/AtlyssModTesting/tree/main/MimicQuestItems))\
+Creates error spam on majority of quest interactions, softlocks quests from being completable and crashes the game in extreme conditions when quest progress is gained.
+<details>
+
+```
+[Error  : Unity Log] MissingMethodException: Method not found: ScriptableQuest .GameManager.LocateQuest(string)
+Stack trace:
+(wrapper dynamic-method) PlayerQuesting.DMD<PlayerQuesting::Check_QuestCompletion>(PlayerQuesting,int)
+(wrapper dynamic-method) PlayerQuesting.DMD<PlayerQuesting::<Apply_QuestItemProgress>g__Iterate_ScriptableQuests|25_0>(PlayerQuesting,ScriptableQuest,int,PlayerQuesting/<>c__DisplayClass25_0&)
+PlayerQuesting.Apply_QuestItemProgress (ScriptableItem _scriptItem) (at <2fcad04139bd48c4b2ef70179c022e44>:0)
+(wrapper dynamic-method) PlayerQuesting.DMD<PlayerQuesting::Accept_Quest>(PlayerQuesting,ScriptableQuest)
+QuestSelectionManager.OnClick_QuestAcceptButton () (at <2fcad04139bd48c4b2ef70179c022e44>:0)
+UnityEngine.Events.InvokableCall.Invoke () (at <c39a522eee05469b8171a6cfeb646c59>:0)
+UnityEngine.Events.UnityEvent.Invoke () (at <c39a522eee05469b8171a6cfeb646c59>:0)
+UnityEngine.UI.Button.Press () (at <5580cc1639314813abcf1c1fe70a3038>:0)
+UnityEngine.UI.Button.OnPointerClick (UnityEngine.EventSystems.PointerEventData eventData) (at <5580cc1639314813abcf1c1fe70a3038>:0)
+UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.IPointerClickHandler handler, UnityEngine.EventSystems.BaseEventData eventData) (at <5580cc1639314813abcf1c1fe70a3038>:0)
+UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) (at <5580cc1639314813abcf1c1fe70a3038>:0)
+UnityEngine.EventSystems.EventSystem:Update()
+```
+</details>
+
+#
+- [**MoreBankTabs**](https://thunderstore.io/c/atlyss/p/16MB/MoreBankTabs/) - ([**Github page**](https://github.com/Jowdan3006/AtlyssMods))\
+Breaks Spike's storage, not allowing any parts of it to load or be interactable. [**Replacement**](https://thunderstore.io/c/atlyss/p/SnivyXXY/MoreBankTabsFixed/)
+<details>
+
+```
+[Error  : Unity Log] NullReferenceException: Object reference not set to an instance of an object
+Stack trace:
+MoreBankTabs.Plugin+AwakePatch.AwakePostfix (ItemStorageManager __instance) (at <d0bd745d93d54509b52a3df4ab6d4eb3>:0)
+(wrapper dynamic-method) ItemStorageManager.DMD<ItemStorageManager::Awake>(ItemStorageManager)
+UnityEngine.GameObject:SetActive(GameObject, Boolean)
+MainMenuManager:Set_MenuCondition(Int32)
+<Process_SendCharacterFile>d__62:MoveNext()
+UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+```
+</details>
+
+#
+- [**DyeCommands**](https://thunderstore.io/c/atlyss/p/16MB/DyeCommands/) - ([**Github page**](https://github.com/Jowdan3006/AtlyssMods))\
+Breaks the ability to send messages. [**Replacement**](https://thunderstore.io/c/atlyss/p/Catman232/Homebrewery/)
+<details>
+
+```
+[Error  : Unity Log] MissingFieldException: Field not found: int .PlayerAppearanceStruct._helmDyeIndex Due to: Could not find field in class
+Stack trace:
+(wrapper dynamic-method) ChatBehaviour.DMD<ChatBehaviour::Cmd_SendChatMessage>(ChatBehaviour,string,ChatBehaviour/ChatChannel)
+(wrapper dynamic-method) ChatBehaviour.DMD<ChatBehaviour::Send_ChatMessage>(ChatBehaviour,string)
+UnityEngine.Events.InvokableCall`1[T1].Invoke (T1 args0) (at <c39a522eee05469b8171a6cfeb646c59>:0)
+UnityEngine.Events.UnityEvent`1[T0].Invoke (T0 arg0) (at <c39a522eee05469b8171a6cfeb646c59>:0)
+UnityEngine.UI.InputField.SendOnSubmit () (at <5580cc1639314813abcf1c1fe70a3038>:0)
+UnityEngine.UI.InputField.OnUpdateSelected (UnityEngine.EventSystems.BaseEventData eventData) (at <5580cc1639314813abcf1c1fe70a3038>:0)
+UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.IUpdateSelectedHandler handler, UnityEngine.EventSystems.BaseEventData eventData) (at <5580cc1639314813abcf1c1fe70a3038>:0)
+UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) (at <5580cc1639314813abcf1c1fe70a3038>:0)
+UnityEngine.EventSystems.EventSystem:Update()
+```
+</details>
+
+#
+- [**quiet_conditions**](https://thunderstore.io/c/atlyss/p/reshiramu/quiet_conditions/) - ([**Github page**](https://github.com/reshiramuu/quiet-conditions))\
+Creates Error spam on majority of skill interactions, interrupts you from using most skills but drains your resources anyway, and sometimes soft/hardlocks.
+<details>
+
+```
+[Error  : Unity Log] MissingFieldException: Field not found: bool .ScriptableCondition._tintEntityOnEffect Due to: Could not find field in class
+Stack trace:
+(wrapper dynamic-method) ScriptableCondition.DMD<ScriptableCondition::Apply_ConditionToEntity>(ScriptableCondition,StatusEntity,StatusEntity,DamageType,int,int,single,single)
+ScriptableSkill.Init_SkillBehavior (StatusEntity _obj) (at <2fcad04139bd48c4b2ef70179c022e44>:0)
+PlayerCasting.Server_CastSkill () (at <2fcad04139bd48c4b2ef70179c022e44>:0)
+PlayerCasting.<Handle_ChannelCasting>g__Handle_StandardCast|67_1 (PlayerCasting+<>c__DisplayClass67_0& ) (at <2fcad04139bd48c4b2ef70179c022e44>:0)
+PlayerCasting.Handle_ChannelCasting () (at <2fcad04139bd48c4b2ef70179c022e44>:0)
+PlayerCasting.Update () (at <2fcad04139bd48c4b2ef70179c022e44>:0)
+```
+</details>
+
+#
+- [**Clearwater_AdditionalFastTravel**](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_AdditionalFastTravel/) - ([**Github page**](https://github.com/ClearwaterUK/atlyss-additionalfasttravel))\
+`/warp` softlocks and `/goto` doesn't work anymore. [**Replacement**](https://thunderstore.io/c/atlyss/p/AtlyssModding/AdditionalFastTravel/)
 <details>
 
 ```
@@ -260,34 +363,8 @@ SettingsManager:Awake()
 </details>
 
 #
-- [**BepInEx Fixer**](https://thunderstore.io/c/atlyss/p/StuntedRaccoon/BepInEx_Fixer/) - ([**Github page**](https://github.com/Skizerzz/BepInExFixer))\
-Throws out a giant harmless error log, ignore it. (Redundant for versions past July 2025)
-<details>
-
-```
-[Warning:  HarmonyX] AccessTools.DeclaredMethod: Could not find method for type GameManager and name Init_CacheExplorer and parameters 
-[Error  : Unity Log] ArgumentException: Undefined target method for patch method static bool BepInExFixer.Plugin+GameManager_Init_CacheExplorer::Prefix()
-Stack trace:
-HarmonyLib.PatchClassProcessor.PatchWithAttributes (System.Reflection.MethodBase& lastOriginal) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-HarmonyLib.PatchClassProcessor.Patch () (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-Rethrow as HarmonyException: Patching exception in method null
-HarmonyLib.PatchClassProcessor.ReportException (System.Exception exception, System.Reflection.MethodBase original) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-HarmonyLib.PatchClassProcessor.Patch () (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-HarmonyLib.Harmony.<PatchAll>b__11_0 (System.Type type) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-HarmonyLib.CollectionExtensions.Do[T] (System.Collections.Generic.IEnumerable`1[T] sequence, System.Action`1[T] action) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-HarmonyLib.Harmony.PatchAll (System.Reflection.Assembly assembly) (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-HarmonyLib.Harmony.PatchAll () (at <474744d65d8e460fa08cd5fd82b5d65f>:0)
-BepInExFixer.Plugin.Awake () (at <6fab36cfbef64bf1b0ce8cd54432c538>:0)
-UnityEngine.GameObject:AddComponent(Type)
-BepInEx.Bootstrap.Chainloader:Start()
-UnityEngine.Application:.cctor()
-SettingsManager:Awake()
-```
-</details>
-
-#
 - [**ClassCombos**](https://thunderstore.io/c/atlyss/p/Yavamar/ClassCombos/)\
-Softlocks and crashes the game when loading a character. (Broken for versions past July 2025)
+Softlocks and crashes the game when loading a character.
 <details>
 
 ```
@@ -299,84 +376,7 @@ TabMenuCell.Update () (at <2fcad04139bd48c4b2ef70179c022e44>:0)
 </details>
 
 #
-- [**SpikeQuestItems**](https://thunderstore.io/c/atlyss/p/ScottyFoxArt/SpikeQuestItems/) - ([**Github page**](https://github.com/ScottyFox/AtlyssModTesting/tree/main/MimicQuestItems))\
-Creates error spam on majority of quest interactions, softlocks quests from being completable and crashes the game in extreme conditions when quest progress is gained. (Broken for versions past July 2025)
-<details>
-
-```
-[Error  : Unity Log] MissingMethodException: Method not found: ScriptableQuest .GameManager.LocateQuest(string)
-Stack trace:
-(wrapper dynamic-method) PlayerQuesting.DMD<PlayerQuesting::Check_QuestCompletion>(PlayerQuesting,int)
-(wrapper dynamic-method) PlayerQuesting.DMD<PlayerQuesting::<Apply_QuestItemProgress>g__Iterate_ScriptableQuests|25_0>(PlayerQuesting,ScriptableQuest,int,PlayerQuesting/<>c__DisplayClass25_0&)
-PlayerQuesting.Apply_QuestItemProgress (ScriptableItem _scriptItem) (at <2fcad04139bd48c4b2ef70179c022e44>:0)
-(wrapper dynamic-method) PlayerQuesting.DMD<PlayerQuesting::Accept_Quest>(PlayerQuesting,ScriptableQuest)
-QuestSelectionManager.OnClick_QuestAcceptButton () (at <2fcad04139bd48c4b2ef70179c022e44>:0)
-UnityEngine.Events.InvokableCall.Invoke () (at <c39a522eee05469b8171a6cfeb646c59>:0)
-UnityEngine.Events.UnityEvent.Invoke () (at <c39a522eee05469b8171a6cfeb646c59>:0)
-UnityEngine.UI.Button.Press () (at <5580cc1639314813abcf1c1fe70a3038>:0)
-UnityEngine.UI.Button.OnPointerClick (UnityEngine.EventSystems.PointerEventData eventData) (at <5580cc1639314813abcf1c1fe70a3038>:0)
-UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.IPointerClickHandler handler, UnityEngine.EventSystems.BaseEventData eventData) (at <5580cc1639314813abcf1c1fe70a3038>:0)
-UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) (at <5580cc1639314813abcf1c1fe70a3038>:0)
-UnityEngine.EventSystems.EventSystem:Update()
-```
-</details>
-
-#
-- [**MoreBankTabs**](https://thunderstore.io/c/atlyss/p/16MB/MoreBankTabs/) - ([**Github page**](https://github.com/Jowdan3006/AtlyssMods))\
-Breaks Spike's storage, not allowing any parts of it to load or be interactable. (Broken for versions past July 2025)
-<details>
-
-```
-[Error  : Unity Log] NullReferenceException: Object reference not set to an instance of an object
-Stack trace:
-MoreBankTabs.Plugin+AwakePatch.AwakePostfix (ItemStorageManager __instance) (at <d0bd745d93d54509b52a3df4ab6d4eb3>:0)
-(wrapper dynamic-method) ItemStorageManager.DMD<ItemStorageManager::Awake>(ItemStorageManager)
-UnityEngine.GameObject:SetActive(GameObject, Boolean)
-MainMenuManager:Set_MenuCondition(Int32)
-<Process_SendCharacterFile>d__62:MoveNext()
-UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
-```
-</details>
-
-#
-- [**quiet conditions**](https://thunderstore.io/c/atlyss/p/reshiramu/quiet_conditions/) - ([**Github page**](https://github.com/reshiramuu/quiet-conditions))\
-Creates Error spam on majority of skill interactions, interrupts you from using most skills but drains your resources anyway, and sometimes soft/hardlocks. (Broken for versions past July 2025)
-<details>
-
-```
-[Error  : Unity Log] MissingFieldException: Field not found: bool .ScriptableCondition._tintEntityOnEffect Due to: Could not find field in class
-Stack trace:
-(wrapper dynamic-method) ScriptableCondition.DMD<ScriptableCondition::Apply_ConditionToEntity>(ScriptableCondition,StatusEntity,StatusEntity,DamageType,int,int,single,single)
-ScriptableSkill.Init_SkillBehavior (StatusEntity _obj) (at <2fcad04139bd48c4b2ef70179c022e44>:0)
-PlayerCasting.Server_CastSkill () (at <2fcad04139bd48c4b2ef70179c022e44>:0)
-PlayerCasting.<Handle_ChannelCasting>g__Handle_StandardCast|67_1 (PlayerCasting+<>c__DisplayClass67_0& ) (at <2fcad04139bd48c4b2ef70179c022e44>:0)
-PlayerCasting.Handle_ChannelCasting () (at <2fcad04139bd48c4b2ef70179c022e44>:0)
-PlayerCasting.Update () (at <2fcad04139bd48c4b2ef70179c022e44>:0)
-```
-</details>
-
-#
-- [**DyeCommands**](https://thunderstore.io/c/atlyss/p/16MB/DyeCommands/) - ([**Github page**](https://github.com/Jowdan3006/AtlyssMods))\
-Breaks the ability to send messages. (Broken for versions past July 2025)
-<details>
-
-```
-[Error  : Unity Log] MissingFieldException: Field not found: int .PlayerAppearanceStruct._helmDyeIndex Due to: Could not find field in class
-Stack trace:
-(wrapper dynamic-method) ChatBehaviour.DMD<ChatBehaviour::Cmd_SendChatMessage>(ChatBehaviour,string,ChatBehaviour/ChatChannel)
-(wrapper dynamic-method) ChatBehaviour.DMD<ChatBehaviour::Send_ChatMessage>(ChatBehaviour,string)
-UnityEngine.Events.InvokableCall`1[T1].Invoke (T1 args0) (at <c39a522eee05469b8171a6cfeb646c59>:0)
-UnityEngine.Events.UnityEvent`1[T0].Invoke (T0 arg0) (at <c39a522eee05469b8171a6cfeb646c59>:0)
-UnityEngine.UI.InputField.SendOnSubmit () (at <5580cc1639314813abcf1c1fe70a3038>:0)
-UnityEngine.UI.InputField.OnUpdateSelected (UnityEngine.EventSystems.BaseEventData eventData) (at <5580cc1639314813abcf1c1fe70a3038>:0)
-UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.IUpdateSelectedHandler handler, UnityEngine.EventSystems.BaseEventData eventData) (at <5580cc1639314813abcf1c1fe70a3038>:0)
-UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) (at <5580cc1639314813abcf1c1fe70a3038>:0)
-UnityEngine.EventSystems.EventSystem:Update()
-```
-</details>
-
-#
-- [**GeistTool Tweaks**](https://thunderstore.io/c/atlyss/p/Alyren/GeistTools_Tweaks/)\
+- [**GeistTool_Tweaks**](https://thunderstore.io/c/atlyss/p/Alyren/GeistTools_Tweaks/)\
 Messes up UI scaling.
 <details>
 
