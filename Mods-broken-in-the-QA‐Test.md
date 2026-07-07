@@ -70,7 +70,7 @@ UnityEngine.Canvas:SendWillRenderCanvases()
 
 #
 - [**ChatX**](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/) - ([**Github**](https://github.com/BobFromIHT/ChatX))
-- [**ServX**](https://thunderstore.io/c/atlyss/p/BobFromIT/ServX/)(?)\
+- [**ServX**](https://thunderstore.io/c/atlyss/p/BobFromIT/ServX/)\
 Broken. Author is aware.
 <details>
 
@@ -97,8 +97,8 @@ Mirror.ThreadLog:Initialize()
 
 #
 - [**Clearwater_ToolbarTweaks**](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_ToolbarTweaks/) - ([**Github**](https://github.com/ClearwaterUK/atlyss-uitweaks))
-- [**AtlyssExecuteHPIndicator**](https://thunderstore.io/c/atlyss/p/BLKNeko/AtlyssExecuteHPIndicator/)\
-Error spam from the Elite property being changed from bool to enum. Toolbar Tweaks may be reuploaded due to author inactivity and author is aware respectively.
+- [**AtlyssExecuteHPIndicator**](https://thunderstore.io/c/atlyss/p/BLKNeko/AtlyssExecuteHPIndicator/) - ([**Github**](https://github.com/BLKNeko/AtlyssExecuteHPIndicator))\
+Error spam from the Elite property being changed from bool to enum. Toolbar Tweaks may be reuploaded due to author inactivity and patch prepared in advance respectively.
 ```
 [Error  : Unity Log] MissingFieldException: Field not found: bool .ScriptableCreep._isElite Due to: Could not find field in class
 Stack trace:
