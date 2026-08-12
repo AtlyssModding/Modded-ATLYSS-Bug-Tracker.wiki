@@ -75,31 +75,11 @@ Likely something to do with the exports of the Meshes. Re-export with some optio
 </details>
 
 ## [NotTruePNG]
-<details><summary><b>List of Packages</b></summary>
-
-- Lacking the proper data to be PNGs, try using an image exporter to ensure they're PNGs.\
-[**One Piece Pack**](https://thunderstore.io/c/atlyss/p/KP_Gaming/One_Piece_Pack/)\
-[**ConsuMadness**](https://thunderstore.io/c/atlyss/p/Pr0t0genos_El_T0stas/ConsuMadness/)\
-[**RandomnessPack**](https://thunderstore.io/c/atlyss/p/Pr0t0genos_El_T0stas/RandomnessPack/)
+- [**One Piece Pack**](https://thunderstore.io/c/atlyss/p/KP_Gaming/One_Piece_Pack/)\
+Lacking the proper data to be PNGs, try using an image exporter to ensure they're PNGs.
 ```
 [Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\KP_Gaming-One_Piece_Pack\HomebreweryFiles\Weapon\AmeNoHabakiri\weapon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-ConsuMadness\HomebreweryFiles\Consumable\Yuri_Ducks\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Cape\(PS)__Cait_Sith_Cape_Part1\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Chestpiece\(PS)__Cait_Sith_Cape_Part2\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Chestpiece\(PS)__Cu_Sith_Chest\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Chestpiece\(PS)__Ratatoskr_Chest\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Chestpiece\(PS)__redcap_dress\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Helm\(PS)__Cait_Sith_Crown\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Helm\(PS)__redcap_hat\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Leggings\(PS)__Cait_Sith_Legwear\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Leggings\(PS)__Cu_Sith_Legwear\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Leggings\(PS)__Ratatoskr_Pantsu\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Leggings\(PS)__redcap_legscars\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Weapon\(PS)__Cait_Sith_Scepter\icon.png
-[Warning:Homebrewery] [NotTruePNG] Image is not actually a PNG, this might cause unexpected issues! File: \plugins\Pr0t0genos_El_T0stas-RandomnessPack\HomebreweryFiles\Weapon\(PS)__Cu_Sith_Magic_Sword\icon.png
 ```
-</details>
-
 ## Missing Vanilla Meshes
 <details><summary><b>List of Packages</b></summary>
 
