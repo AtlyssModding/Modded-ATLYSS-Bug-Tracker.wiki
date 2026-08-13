@@ -45,14 +45,12 @@ Homebrewery doesn't have these files neither does the mod have a SFX folder?
 <details><summary><b>List of Packages</b></summary>
 
 - The Mesh folder only accepts 1 Mesh, check if there's more than that by accident?\
-[**AbyssalRam Abyssal Imp Skin**](https://thunderstore.io/c/atlyss/p/AbyssalRam/AbyssalRam_Abyssal_Imp_Skin/)\
 [**Archons Bits And Pieces**](https://thunderstore.io/c/atlyss/p/Archons/Archons_Bits_And_Pieces/)\
 [**Mens Fashion**](https://thunderstore.io/c/atlyss/p/Stoingularity/Mens_Fashion/)\
 [**Pipeargill Assets**](https://thunderstore.io/c/atlyss/p/pipeargill/Pipeargill_Assets/)\
 [**The Blossoms Armoury**](https://thunderstore.io/c/atlyss/p/The_Blossoms/The_Blossoms_Armoury/)\
 [**Clandestine ContentPack**](https://thunderstore.io/c/atlyss/p/TZH/Clandestine_ContentPack/)
 ```
-[Warning:Homebrewery] AbyssalRam-AbyssalRam_Abyssal_Imp_Skin-Mesh-BladeOfFlesh - Glb file returned more than one mesh, we only want one!
 [Warning:Homebrewery] Archons_Bits_And_Pieces-Mesh-Moth - Glb file returned more than one mesh, we only want one!
 [Warning:Homebrewery] Stoingularity-Mens_Fashion-Mesh-HoodUrban - Glb file returned more than one mesh, we only want one!
 [Warning:Homebrewery] The_Blossoms-The_Blossoms_Armoury-Mesh-Remnant_Bow - Glb file returned more than one mesh, we only want one!
@@ -61,16 +59,6 @@ Homebrewery doesn't have these files neither does the mod have a SFX folder?
 [Warning:Homebrewery] The_Blossoms-The_Blossoms_Armoury-Mesh-Spatula - Glb file returned more than one mesh, we only want one!
 [Warning:Homebrewery] pipeargill-Pipeargill_Assets-Mesh-Taurus_Horns_1 - Glb file returned more than one mesh, we only want one!
 [Warning:Homebrewery] TZH-Clandestine_ContentPack-Mesh-Descen_Ankh - Glb file returned more than one mesh, we only want one!
-```
-- [**AbyssalRam Abyssal Imp Skin**](https://thunderstore.io/c/atlyss/p/AbyssalRam/AbyssalRam_Abyssal_Imp_Skin/)\
-Likely something to do with the exports of the Meshes. Re-export with some options off?
-```
-[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
-[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
-[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
-[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
-[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
-[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
 ```
 </details>
 
