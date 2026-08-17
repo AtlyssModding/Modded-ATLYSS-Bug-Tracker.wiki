@@ -48,15 +48,10 @@ Homebrewery doesn't have these files neither does the mod have a SFX folder?
 [**Archons Bits And Pieces**](https://thunderstore.io/c/atlyss/p/Archons/Archons_Bits_And_Pieces/)\
 [**Mens Fashion**](https://thunderstore.io/c/atlyss/p/Stoingularity/Mens_Fashion/)\
 [**Pipeargill Assets**](https://thunderstore.io/c/atlyss/p/pipeargill/Pipeargill_Assets/)\
-[**The Blossoms Armoury**](https://thunderstore.io/c/atlyss/p/The_Blossoms/The_Blossoms_Armoury/)\
 [**Clandestine ContentPack**](https://thunderstore.io/c/atlyss/p/TZH/Clandestine_ContentPack/)
 ```
 [Warning:Homebrewery] Archons_Bits_And_Pieces-Mesh-Moth - Glb file returned more than one mesh, we only want one!
 [Warning:Homebrewery] Stoingularity-Mens_Fashion-Mesh-HoodUrban - Glb file returned more than one mesh, we only want one!
-[Warning:Homebrewery] The_Blossoms-The_Blossoms_Armoury-Mesh-Remnant_Bow - Glb file returned more than one mesh, we only want one!
-[Warning:Homebrewery] The_Blossoms-The_Blossoms_Armoury-Mesh-Sallet_Close - Glb file returned more than one mesh, we only want one!
-[Warning:Homebrewery] The_Blossoms-The_Blossoms_Armoury-Mesh-Sallet_Open - Glb file returned more than one mesh, we only want one!
-[Warning:Homebrewery] The_Blossoms-The_Blossoms_Armoury-Mesh-Spatula - Glb file returned more than one mesh, we only want one!
 [Warning:Homebrewery] pipeargill-Pipeargill_Assets-Mesh-Taurus_Horns_1 - Glb file returned more than one mesh, we only want one!
 [Warning:Homebrewery] TZH-Clandestine_ContentPack-Mesh-Descen_Ankh - Glb file returned more than one mesh, we only want one!
 ```
